@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <Style>
+        body{
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            
+        }
+    #container{
+        min-height: 100vh;
+        display: grid;
+        grid-template-areas: "header header" "menu menu" "pic pic" "content1 content2" "footer footer";
+        grid-template-rows: 60px 20px 100px auto 40px;
+        grid-template-columns: 2fr 1fr;
+        width: 100%
+    }
+    #header{
+        grid-area: header;
+        background-color: rgb(179, 93, 50);
+        color: green;
+        font-size: 28px;
+        font-weight: bold;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        text-shadow: 0px 2px 8px white;
+        padding-top: 10px;
+        padding-left: 10px;
+        
+    }
+    #menu{
+        grid-area: menu;
+        background-color: rgb(218, 227, 231);
+        display: flex;
+        
+        align-items: center;
+        padding-bottom: 10px;
+        padding-top: 0px;
+        padding: 10px;
+
+    }
+    #menu_ul {
+    display: flex;
+    flex-direction: row;  /* hiển thị ngang */
+    list-style-type: none;
+    gap: 40px;  
+    margin: 0;
+    padding: 0;
+    }
+
+    .menu_li {
+        color: rgb(179, 93, 50);
+        font-family: 'Times New Roman', Times, serif;
+        cursor: pointer;
+    }
+
+    #pic{
+        grid-area: pic;
+        background-color: rgb(253, 249, 250);
+    }
+    #content1{
+        grid-area: content1;
+        background-color: rgb(253, 249, 250);
+        padding-right: 70px;
+    }
+    #content1 > #header1{
+        font-size: 25;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        font-weight: bold;
+        color: rgb(179, 93, 50) ;
+        padding-left: 10px;
+    }
+    #content1 > #nd1{
+        font-size: 16;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        font-style: italic;
+        color: rgb(226, 149, 93) ;
+        padding-left: 20px;
+    }
+    form{
+        font-size: 20;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        color: rgb(211, 211, 211) ;
+        padding-left: 40px;
+    }
+    #input{
+        width: 100%;
+        border: none;               /* bỏ viền mặc định */
+        border-bottom: 1px solid #333; /* chỉ có gạch dưới */
+        padding: 4px 2px;
+        margin-bottom: 7px;
+        font-size: 12px;
+        background: transparent;    /* trong suốt */
+        outline: none; 
+    }
+    #input:focus{
+        border-bottom: 2px solid dodgerblue;
+    }
+    input{
+        background-color: rgb(39, 116, 39);
+        padding-top: 10px;
+        color: white;
+    }
+    #content2{
+        grid-area: content2;
+        background-color: rgb(253, 249, 250);
+        padding-left: 30px;
+        
+    }
+    #line1{
+        background-color: rgb(250, 235, 206);
+        border-top-left-radius:10%;
+        border-top-right-radius: 10%;
+        
+        padding-left: 10px;
+        
+    }
+    #ndline1{
+        font-size: 22px;
+        color:rgb(118, 57, 26);
+        padding-left: 30px;
+        font-weight: bold;
+    }
+    ul{
+        display: flex; 
+        flex-direction: column; 
+        gap: 5px;
+        list-style-type: square;
+        list-style-position: inside;
+    }
+    li{
+        font-weight: normal;
+        color:  rgb(217, 146, 60);
+        
+        
+    }
+    #td{
+        font-size: 22px;
+        color:rgb(118, 57, 26);
+        padding-left: 30px;
+        font-weight: bold;
+    }
+    #nd2{
+        font-size: 18px;
+        color:rgb(111, 108, 108);
+       
+    }
+    #footer{
+        grid-area: footer;
+        background-color: rgb(217, 146, 60);
+        padding-top: 5px;
+        display: flex;
+        justify-content: center;
+    }
+
+    </Style>
+
+</head>
+<body>
+    <div id = "container">
+        <div id = "header">AUTUMN TRAVEL COMPANY</div>
+        <div id = "menu">
+            <ul id = "menu_ul">
+                <li id = "menu_li">Home</li>
+                <li id = "menu_li">About</li>
+                <li id = "menu_li">Products</li>
+                <li id = "menu_li">Services</li>
+                <li id = "menu_li">Order</li>
+            </ul>
+        </div>
+        <div id = "pic">
+            <img src="Screenshot 2025-09-12 194557.png" style="width:100%; height:100px;">
+
+        </div>
+        <div id = "content1">
+            <div id = "header1">
+                <p>Sign up for membership benefits</p>
+            </div>
+            <div id = "nd1">
+                <p>Our philisophical are transparency, respect,
+	formality and responsibility. Our stimulus is your enthusiasm. 
+	Our motto is your satisfation.</p>
+            </div>
+            <div >
+                <form>
+                    <tabel>
+                            <div><label for ="name">Username</label></div>
+                            <br>
+                            <div><input id = "input" type ="text" id = "name"></div>
+                            <br>
+                            <div><label for ="email">Email</label></div>
+                            <br>
+                            <div><input id = "input" type="email" id = "email"></div>
+                            <br>
+                            <div><label for ="mk">Password</label></div>
+                            <br>
+                            <div><input id = "input" type = "password" id = "mk"></div>
+                            <br>
+                            <div><label for ="mk2">Retyoe password</label></div>
+                            <br>
+                            <div><input id = "input" type="password" id = "mk2"></div>
+                            <br>
+                            <input type="submit" value="SIGN ME UP">
+                    </tabel>
+                </form>
+            </div>
+        </div>
+        <div id = "content2">
+            <div id = "line1">
+                <p id = "ndline1">Links</p>
+                <ul>
+                    <li>Make your Own Tour</li>
+                    <li>Maldives Tours</li>
+                    <li>Nature & Adventure</li>
+                    <li>Readymade Tours</li>
+                    <li>Europe Tours</li>
+                    <li>Rusia Tours</li>
+                </ul>
+            </div>
+            <div id = "line2">
+                <p id = "td">More Info</p>
+                <img src="lá.png" height="100">
+                <p id = "nd2">Our purpose is the client who gives to us the opportunites to serve and to make known the reality arround the world</p>
+            </div>
+        </div>
+        <div id = "footer">2017 Software Engineering Department Test Date 16 Sep 2017</div>
+    </div>
+</body>
+</html>

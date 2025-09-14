@@ -1,0 +1,244 @@
+<!DOCTYPE html> <!--lam sao de full nguyen trang-->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0px;
+            padding: 0px;
+            min-height: 100vh; 
+            box-sizing: border-box;
+        }
+        
+        #container {
+            flex :1;
+            display: grid;
+            grid-template-areas: "headerleft headerright" "contentleft contentright " "footer footer";
+            grid-template-columns: 1fr 1fr;
+            
+        }
+        
+        #headerleft {
+            display: flex;
+            grid-area: headerleft;
+            align-items: center;
+            justify-content: space-around;
+            background-color: rgb(75, 133, 220);
+            color: white;
+            font-size: 20px;
+            border-bottom: 3px dashed transparent;
+            border-image: repeating-linear-gradient(
+                to right,
+                rgb(227, 102, 123) 0 10px,   /* 10px là đoạn màu */
+                transparent 10px 20px  /* 10px là khoảng trống */
+            ) 1;
+            height:60px;
+            
+
+
+        }
+        
+        ul {
+            list-style-type: none;
+            display: flex;
+            justify-content: space-around;
+            width: 100%; /*trải rộng hết chiều ngang*/
+        }
+        
+        li {
+            margin: 0px;
+        }
+        
+        #headerright {
+            grid-area: headerright;
+            background-color:  rgb(75, 133, 220);
+            display: flex;
+            justify-content: end;
+            color: aliceblue;
+            font-size: 28px;
+            text-shadow: 4px 4px 8px rgb(227, 102, 123);
+            padding-top: 10px;
+            padding-right: 20px;
+            font-family: arial, sans-serif;
+            border-bottom: 3px dashed transparent;
+            border-image: repeating-linear-gradient(
+                to right,
+                rgb(227, 102, 123) 0 10px,   /* 10px là đoạn màu */
+                transparent 10px 20px  /* 10px là khoảng trống */
+            ) 1;
+
+            
+        }
+        
+        #contentleft {
+            grid-area: contentleft;
+            background-color:  rgb(75, 133, 220);
+            font-size: 20px;
+            font-family: Arial, sans-serif;
+            border-bottom: 3px dashed transparent;
+            border-image: repeating-linear-gradient(
+                to right,
+                rgb(227, 102, 123) 0 10px,   /* 10px là đoạn màu */
+                transparent 10px 20px  /* 10px là khoảng trống */
+            ) 1;
+
+        }
+        #contentleft > #line3{
+            color: white;
+            font-size: 23px;
+            font-family: Arial, Helvetica, sans-serif;
+            padding-left: 5px;
+        }
+        #contentleft > #line4{
+            color: white;
+            font-size: 12px;
+            padding: 5px;
+            
+            
+        }
+        form{
+            color: white;
+            font-size: 12px;
+            padding-left:  40px;
+            
+        }
+        label {
+            
+            display: inline-block;
+            width: 180px;   /* đặt chiều rộng hợp lý */
+            word-wrap: break-word; /*giúp chữ dài tự động xuống dòng, tránh làm hỏng bố cục.*/
+        }
+        select, textarea, input{
+            border-radius: 5px;
+            border: 2px solid lightpink;
+        }
+        #contentright {
+            grid-area: contentright;
+            background-color:  rgb(75, 133, 220);
+            border-bottom: 3px dashed transparent;
+            border-image: repeating-linear-gradient(
+                to right,
+                rgb(227, 102, 123) 0 10px,   /* 10px là đoạn màu */
+                transparent 10px 20px  /* 10px là khoảng trống */
+            ) 1;
+        }
+        img{
+            height: 180px;
+            padding: 20px;
+            border-radius: 10px; /*???*/
+        }
+        #contentright>#line1{
+            padding-left: 30px;
+            font-size:25px ;
+            font-weight: 600;
+            color: rgb(169, 225, 244) ;
+            text-shadow: 2px 2px 4px pink;
+        }
+        #contentright>#line2{
+            padding-left: 30px;
+            font-weight: 550;
+            color: lightblue;
+            font-style: italic;
+        }
+
+
+        #footer {
+            grid-area: footer;
+            background-color:  rgb(75, 133, 220);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            
+        }
+        
+        #footer>p {
+            margin: 5px;
+        }
+        
+    </style>
+</head>
+
+<body>
+
+    <div id="container">
+        <div id="headerleft">
+            <ul>
+                <li>Home</li>
+                <li>Products</li>
+                <li>Services</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+        <div id="headerright">Sky World</div>
+        <div class = "line"></div>
+        <div id="contentleft">
+            <div id ="line3">Registration Information</div>
+            <div id ="line4">Start your travel planning now with our on-line tour regstration form. Just tell us a little about yourself and your group and one of our travel experts will contact you to create the perfect custom built for your
+                group's needs . You've arrived.
+            </div>
+        <div>
+            <form>
+                <table>
+                    <tr>
+                        <td><label for="title">Title</label></td>
+                        <td>
+                            <select id="title">
+                                <option>Mr.</option>
+                                <option>Mrs.</option>
+                                <option>Ms.</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="fullname">Full Name*</label></td>
+                        <td><input type="text" id="fullname" placeholder="Full Name"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="address">Mailing Address</label></td>
+                        <td><input type="text" id="address" placeholder="Mailing Address"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="city">City</label></td>
+                        <td><input type="text" id="city" placeholder="City"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="country">Country</label></td>
+                        <td><input type="text" id="country" placeholder="Country"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="feedback">Specific questions or requests about your tour</label></td>
+                        <td><textarea id="feedback" rows="4" placeholder="Specific questions or requests about your tour"></textarea></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td>
+                            <input type="submit" value="Submit">
+                            <input type="reset" value="Reset">
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </div>
+
+        </div>
+        <div id="contentright">
+            <img src="sky_small.jpg" alt="Sky">
+            <p id ="line1">Your've arrived.</p>
+            <p id = "line2">Journeys as great as the destinations.</p>
+        </div>
+        <div class = "line"></div>
+        <div id="footer">
+            <p>2016 Sky World Tours. All rights reserved.</p>
+            <p>Contact information: Student Name | StudentID | Testing Date</p>
+        </div>
+
+    
+
+</body>
+
+</html>

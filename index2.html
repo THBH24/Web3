@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            height: 100%; 
+            margin:0%;
+            padding:0%;
+        }
+        #container{
+            min-height: 100vh;
+            display: grid;
+            grid-template-areas: "headerleft headerright headerright" "content1 content1 content3"  "footer footer footer";
+
+        }
+        
+        #headerleft{
+            grid-area: headerleft;
+            background-color: rgb(32, 89, 182);
+            display: flex;
+            align-items: center;
+            color: white;
+            gap: 10px;
+            padding: 5px 10px;
+        
+            
+            
+        }
+        #headerright{
+            grid-area:  headerright;
+            background-color: rgb(32, 89, 182);
+            gap:2px;
+            padding: 5px 10px;
+            
+            
+            
+        }
+        #headerright>img{ /**???*/
+            border-radius: 10%;
+        }
+        #top{
+            display: flex;
+            justify-content: end;
+            padding: 5px;
+            gap: 5px;
+
+        }
+        ul{
+            list-style-type: none;
+            display: flex;
+            justify-content: space-around;
+            padding-bottom: 5px;
+        }
+        li{
+            background-color: rgb(96, 127, 195);
+            padding: 5px;
+            border-width: 1px;
+            border-style: solid;
+            border-color: bisque; /**????? tại sao không có viền màu ????**/
+            color: white;
+        }
+    
+        #content1{
+            grid-area: content1;
+            background-color: aliceblue;
+            display: grid;
+            grid-template-areas: "headerdconent1 headerdconent1" "column1 column2";
+        }
+        #headerdconent1{
+            grid-area: headerdconent1;
+            font-size: 20px;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 0;
+            margin-top: 0;
+            line-height: 1.2;
+        }
+        #column1{
+            grid-area: column1;
+            margin-top: 0;
+            
+        }
+        #column1 > #ndcot1{
+            font-size: 18px;
+            color: rgb(208, 81, 39);
+            font-style: italic;
+            text-shadow: 1px 0px 2px green; /**1px: độ lệch ngang của bóng-0px: độ lệch dọc của bóng - 2px: độ mờ/nhòe của bóng.**/
+            gap:10px;
+        }
+        #column > form{
+            padding-top: 10px; /** không cách ra **/
+            
+            
+        }
+        input{
+            background-color:rgb(251, 249, 249);
+            border-radius: 5px;
+            gap: 10px; /**làm sao để form thưa ra đẹp hơn**/
+        }
+        #mot li:hover{
+            color: rgb(96, 127, 195)
+        } /** ?????***/
+
+        #column2{
+            grid-area: column2;
+            margin-top: 0;
+            
+
+            
+        }
+        #column2 >#cot2line1{
+            font-size: 20px;
+            font-style: italic;
+            font-family: 'Times New Roman', Times, serif;
+            
+            padding-left: 15px;
+            
+        }
+        #column2 >#ndcot2{
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 14px;
+            padding-top: 8px;
+
+        }
+        #content3{
+            grid-area: content3;
+            display: flex;
+            flex-direction: column;
+            background-color: rgb(251, 249, 249); 
+            margin: 15px 20px 90px 20px;
+            padding: 10px ;
+        }
+        #content3 > #line1{
+            font-size: 20px;
+            font-style: italic;
+            font-family: 'Times New Roman', Times, serif;
+            padding-top: 20px ;
+            padding-left: 15px;
+        }
+       
+        #content3 > a{
+            color: rgb(96, 127, 195);
+            display: flex;
+            align-self: end;
+        }
+        #footer{
+            grid-area: footer;
+            background-color: rgb(96, 127, 195);
+            padding-block-end: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div id = "container">
+        <div id = "headerleft">
+            <img src="hoa.jpg" alt="hoa" height = "40">
+            <div><p>FlowerBox 360<br>
+            ...to get your daily dose of luxury roses!</p></div>
+            
+        </div>
+        <div id = "headerright">
+            <div id = top>
+                <label for = "search"></label>
+                <input type = "text" placeholder="Search the site ...">
+                <input type = "submit" value = "Go">
+            </div>
+            <div id = under>
+                <ul>
+                    <li id="Home">Home</li>
+                    <li id = "Promotion">Promotion</li>
+                    <li id = "gift">Gift Baskets</li>
+                    <li id = "services">Flower Services</li>
+                    <li id = "about">About</li>
+                </ul>
+            </div>
+        </div>
+
+        <div id = "content1">
+            <p id = "headerdconent1">Why Not Contact Us Today!</p> 
+            <div id = "column1">
+                <div id="ndcot1">For FlowerBox 360 shopers, that means not only can you send your friends and loves ones the highest
+    quality flowers found on online, but thatt you can do so at a great value.
+    FlowerBox 360 Info!</div>
+            
+                <form >
+                    <table>
+                        <tr>
+                            <td><label for = "name">Name:</label></td>
+                            
+                            <td><label for = "email">Email:</label></td>
+                            
+                        </tr>
+                        <tr>
+                            <td><input type = "text" id = "name"></td>
+                            <td><input for = "email" id = email></td>
+                        </tr>
+                        <tr><td><label for = "tel">Telephone:</label></td>
+                        <td><label for = "sub">Subject:</label></td>
+                        <tr>
+                            <td><input type = "tel" id = tel></td>
+                            <td><input for = "text" id = sub></td></tr>
+                        </tr>
+                        <tr><td><label for="Mess">Message:</label></td>
+                        </tr>
+                        <tr><td><textarea name="Message" id=" Mess" row = "5"></textarea></td></tr>
+                        <tr> <td><input type = "submit" value = "submit" >
+                        <input type = "reset" value = "reset"></td></tr>
+                    </table>
+                </form>
+            </div>
+            <div id = "column2">
+                <div id ="cot2line1">FlowerBox 360 Info!</div>
+                <div id="ndcot2">Openationg Hours:
+                    Monday-Friday:9:000am-5:00pm
+                    Saturday:9:00am-1.00pm.
+                    Sunday:CLosed (No Deliveries)
+                    ORDER ONLINE 24/7
+                </div>
+                <div id="ndcot2">Software Engineering Dept.
+                    Information Technology Faculty
+                    First Floor, H Building
+                </div>
+                <div id="ndcot2">
+                    12 Nguyen Van Bao, Ward 4,
+                    Go Vap District, Ho Chi Minh City
+                    Tel: 0283.8940 390
+                    Fax: 0283.9940 954
+            </div>
+        </div>
+        </div>
+
+        
+        <div id = "content3">
+            <div id = "line1">Discounts & Spacials</div>
+            <img src="bai2.jpg" height="300">
+            <div id = "line2">FlowerBox 360 offers many great discounts throught the year, 
+from coupons and coupon codes, to promo codes and other savings. We also offer military flower discounts to our wonderfull troppps!</div>
+            <div>
+                <a href = "https://www.w3schools.com/Css/" target="_blank"> Read more >>></a>
+            </div>
+        </div>
+        <div id = "footer">
+            Copyright © 2017 - All Rights Reserved - Software Engineering Department - Industrial University of Ho Chi Minh City
+        </div>
+    </div>
+</body>
+</html>
